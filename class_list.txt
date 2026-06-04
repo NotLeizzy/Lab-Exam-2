@@ -1,0 +1,5 @@
+# Class List — Student Records
+# Format: ID|Name|Course/Section
+547761|Lei|BSIT-8437
+123456|Liway|BSIT 8437
+654321|Dan RJ|BSCE 1234
